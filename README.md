@@ -1,3 +1,7 @@
+UPDATE:
+
+P2PHTTP is discontinued.
+
 # P2PHTTP
 
 P2PHTTP is an experimental peer-to-peer transport built on plain HTTP/1.1 and
